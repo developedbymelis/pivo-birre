@@ -1,9 +1,9 @@
 {
   "1": {
-    "id": 77184,
-    "prices": "30 cl €5 · 50 cl €6",
-    "at": 1795737654687,
-    "file": "stories/2026-11-27-0000-spina-1-sold-out.mp4"
+    "id": 97127,
+    "prices": "40 cl €5 · 50 cl €6",
+    "at": 1795906648550,
+    "file": "stories/2026-11-28-2257-spina-1-nina.mp4"
   },
   "2": {
     "id": 50309,
@@ -12,16 +12,16 @@
     "file": "stories/2026-11-20-1708-spina-2-aventinus.mp4"
   },
   "3": {
-    "id": 74184,
+    "id": 58210,
     "prices": "30 cl €6 · 40 cl €7 · 50 cl €8",
-    "at": 1795208376545,
-    "file": "stories/2026-11-20-2059-spina-3-rockfield.mp4"
+    "at": 1795906672182,
+    "file": "stories/2026-11-28-2257-spina-3-spaceman.mp4"
   },
   "4": {
-    "id": 74870,
-    "prices": "30 cl €6,5 · 40 cl €7,5 · 50 cl €9",
-    "at": 1795295459940,
-    "file": "stories/2026-11-21-2110-spina-4-green-lobster.mp4"
+    "id": 90750,
+    "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5",
+    "at": 1795906695151,
+    "file": "stories/2026-11-28-2257-spina-4-block-buster-buster.mp4"
   },
   "5": {
     "id": 74507,

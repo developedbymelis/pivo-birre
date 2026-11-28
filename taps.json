@@ -1,11 +1,11 @@
 {
   "1": {
-    "id": 77184,
-    "name": "Sold Out",
-    "brewery": "Hop Skin",
-    "style": "German Pils",
-    "abv": 5.2,
-    "prices": "30 cl €5 · 50 cl €6"
+    "id": 97127,
+    "name": "Nina",
+    "brewery": "Brewfist",
+    "style": "Pils Gluten Free",
+    "abv": 4.5,
+    "prices": "40 cl €5 · 50 cl €6"
   },
   "2": {
     "id": 50309,
@@ -16,20 +16,20 @@
     "prices": "30 cl €5,5 · 40 cl €6,5 · 50 cl €8"
   },
   "3": {
-    "id": 74184,
-    "name": "Rockfield",
-    "brewery": "Alder Beer Co.",
-    "style": "American IPA",
-    "abv": 6.8,
+    "id": 58210,
+    "name": "Spaceman",
+    "brewery": "Brewfist",
+    "style": "West Coast IPA",
+    "abv": 7,
     "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "4": {
-    "id": 74870,
-    "name": "Green Lobster",
-    "brewery": "Alder Beer Co.",
-    "style": "American IPA",
-    "abv": 6.8,
-    "prices": "30 cl €6,5 · 40 cl €7,5 · 50 cl €9"
+    "id": 90750,
+    "name": "Block Buster Buster",
+    "brewery": "Wild Raccoon",
+    "style": "American Pale Ale",
+    "abv": 5.4,
+    "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "5": {
     "id": 74507,
