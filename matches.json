@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T17:36:36.419Z",
+  "updated": "2026-11-29T03:30:47.683Z",
   "source": "ESPN",
   "list": [
     {
@@ -23,6 +23,14 @@
       "away": "Genoa",
       "date": "2026-12-14",
       "time": "18:30",
+      "competition": "Serie A",
+      "priority": true
+    },
+    {
+      "home": "Atalanta",
+      "away": "Napoli",
+      "date": "2026-12-20",
+      "time": "20:45",
       "competition": "Serie A",
       "priority": true
     }

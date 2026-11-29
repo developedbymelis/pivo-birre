@@ -178,7 +178,7 @@ menu,,,AperiPivo a scorrimento,,,,,sì = le alternative all’AperiPivo si scorr
 menu,,,Manifesto AperiPivo,,,,,sì = mostra il manifesto AperiPivo attuale; no = al suo posto la card «Il Cestino dei Fritti» (con il riquadro allergeni),,no,,,,,,,,,,,,
 menu,,,Appena spillata,,,,,Le birre arrivate da meno di 24 ore lampeggiano nel menu («Appena spillata»),,sì,,,,,,,,,,,,
 menu,,,Atalanta,,,,,Nei giorni in cui gioca l’Atalanta: colori nerazzurri e riquadro della partita,,sì,,,,,,,,,,,,
-menu,,,Recensione Google,,,,,,,sì,,,,,,,,,,,,
+menu,,,Recensione Google,,,,,https://search.google.com/local/writereview?placeid=ChIJ2XOkf1BRgUcRxvJCxvLIFcY,,sì,,,,,,,,,,,,
 menu,,,Google Analytics,,,,,,,sì,,,,,,,,,,,,
 menu,,,Dati legali,,,,,"Pivo Beer Bar S.r.l.s. unipersonale · Via G.B. Moroni 11, 24122 Bergamo (BG) · P.IVA e C.F. 04849950169 · Registro Imprese di Bergamo, REA BG-494091 · Capitale sociale € 1.000 i.v.",,sì,,,,,,,,,,,,
 menu,,,Passate da qui,,,,,Riquadro «Birre passate da qui» sotto Sorprendimi + sezione in fondo al menu con tutte le birre spillate (dal robot),,no,,,,,,,,,,,,
