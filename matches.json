@@ -1,15 +1,7 @@
 {
-  "updated": "2026-11-30T12:02:14.534Z",
+  "updated": "2026-11-30T22:11:25.012Z",
   "source": "ESPN",
   "list": [
-    {
-      "home": "Lecce",
-      "away": "Atalanta",
-      "date": "2026-11-30",
-      "time": "18:30",
-      "competition": "Serie A",
-      "priority": true
-    },
     {
       "home": "Lazio",
       "away": "Atalanta",
