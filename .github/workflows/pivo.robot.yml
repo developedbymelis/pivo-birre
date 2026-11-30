@@ -27,6 +27,9 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
 
+      - name: Passate da qui (elenco delle birre diverse)
+        run: node scripts/storia.mjs
+
       - name: Partite (Atalanta)
         run: node scripts/fixtures.mjs
         env:
@@ -55,7 +58,7 @@ jobs:
         run: |
           git config user.name "pivo-robot"
           git config user.email "pivo-robot@users.noreply.github.com"
-          for f in profiles.json status.json taps.json matches.json sheet.csv stories; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in profiles.json status.json taps.json matches.json storia.json sheet.csv stories; do if [ -e "$f" ]; then git add "$f"; fi; done
           if git diff --cached --quiet; then echo "Nessuna novità."; exit 0; fi
           git commit -m "PIVO: aggiornamento automatico"
           git push
