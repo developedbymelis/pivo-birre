@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:36:59.125Z",
+ "updated": "2026-12-02T15:33:00.407Z",
  "list": [
   {
    "id": "97127",
@@ -485,6 +485,15 @@
    "style": "Belgian Ale",
    "abv": "7",
    "tap": "7",
+   "first": "2026-12-02"
+  },
+  {
+   "id": "62331",
+   "name": "Seta",
+   "brewery": "Birrificio Rurale",
+   "style": "Blanche",
+   "abv": "5",
+   "tap": "8",
    "first": "2026-12-02"
   }
  ]
