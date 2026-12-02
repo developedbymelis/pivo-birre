@@ -40,20 +40,20 @@
     "prices": "30 cl €6,5 · 40 cl €8 · 50 cl €9,5"
   },
   "6": {
-    "id": 41389,
-    "name": "/ Guinness Lambic & Stout",
-    "brewery": "Brewery John Martin & Brewery Timmermans",
-    "style": "Sour / Wild Ale",
-    "abv": 6,
-    "prices": "30 cl €5,5 · 40 cl €6,5 · 50 cl €8"
+    "id": 77281,
+    "name": "N'ice Chouffe",
+    "brewery": "Brasserie d'Achouffe",
+    "style": "Winter Ale",
+    "abv": 10,
+    "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "7": {
-    "id": 66158,
-    "name": "Zinnebir",
-    "brewery": "Brasserie de la Senne",
-    "style": "Belgian Blond Ale",
-    "abv": 5.8,
-    "prices": "30 cl €5,5 · 40 cl €6,5 · 50 cl €8"
+    "id": 53855,
+    "name": "Père Noël",
+    "brewery": "Brouwerij De Ranke",
+    "style": "Belgian Ale",
+    "abv": 7,
+    "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "8": {
     "id": 96366,

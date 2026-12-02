@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:45:00+01:00",
+ "updated": "2026-12-02T05:36:59.125Z",
  "list": [
   {
    "id": "97127",
@@ -468,6 +468,24 @@
    "abv": "5.4",
    "tap": "4",
    "first": "2026-11-28"
+  },
+  {
+   "id": "77281",
+   "name": "N'ice Chouffe",
+   "brewery": "Brasserie d'Achouffe",
+   "style": "Winter Ale",
+   "abv": "10",
+   "tap": "6",
+   "first": "2026-12-02"
+  },
+  {
+   "id": "53855",
+   "name": "Père Noël",
+   "brewery": "Brouwerij De Ranke",
+   "style": "Belgian Ale",
+   "abv": "7",
+   "tap": "7",
+   "first": "2026-12-02"
   }
  ]
 }
