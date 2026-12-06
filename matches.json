@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-06T14:42:47.548Z",
+  "updated": "2026-12-06T22:05:12.113Z",
   "source": "ESPN",
   "list": [
-    {
-      "home": "Lazio",
-      "away": "Atalanta",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "competition": "Serie A",
-      "priority": true
-    },
     {
       "home": "Atalanta",
       "away": "Genoa",

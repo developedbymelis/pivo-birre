@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:15:53.900Z",
+ "updated": "2026-12-06T22:05:11.356Z",
  "list": [
   {
    "id": "97127",
@@ -522,6 +522,15 @@
    "abv": "5.2",
    "tap": "1",
    "first": "2026-12-04"
+  },
+  {
+   "id": "86617",
+   "name": "LUMIT - GLUTEN FREE",
+   "brewery": "Hammer",
+   "style": "American Pale Ale (APA)",
+   "abv": "5",
+   "tap": "4",
+   "first": "2026-12-06"
   }
  ]
 }
