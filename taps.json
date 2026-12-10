@@ -1,11 +1,11 @@
 {
   "1": {
-    "id": 97507,
-    "name": "Bundes Gluten free",
-    "brewery": "Hammer",
-    "style": "Pils",
+    "id": 77184,
+    "name": "Sold Out",
+    "brewery": "Hop Skin",
+    "style": "German Pils",
     "abv": 5.2,
-    "prices": "40 cl €5 · 50 cl €6"
+    "prices": "30 cl €5 · 50 cl €6"
   },
   "2": {
     "id": 50309,
@@ -56,8 +56,8 @@
     "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "8": {
-    "id": 62331,
-    "name": "Seta",
+    "id": 62361,
+    "name": "Seta Special",
     "brewery": "Birrificio Rurale",
     "style": "Blanche",
     "abv": 5,
