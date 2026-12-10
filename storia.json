@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:45:19.438Z",
+ "updated": "2026-12-10T19:12:22.988Z",
  "list": [
   {
    "id": "97127",
@@ -539,6 +539,15 @@
    "style": "Blanche",
    "abv": "5",
    "tap": "8",
+   "first": "2026-12-10"
+  },
+  {
+   "id": "39005",
+   "name": "Stille Nacht",
+   "brewery": "De Dolle Brouwers",
+   "style": "Belgian Strong Ale",
+   "abv": "12",
+   "tap": "7",
    "first": "2026-12-10"
   }
  ]

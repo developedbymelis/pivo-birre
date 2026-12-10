@@ -48,12 +48,12 @@
     "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "7": {
-    "id": 53855,
-    "name": "Père Noël",
-    "brewery": "Brouwerij De Ranke",
-    "style": "Belgian Ale",
-    "abv": 7,
-    "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
+    "id": 39005,
+    "name": "Stille Nacht",
+    "brewery": "De Dolle Brouwers",
+    "style": "Belgian Strong Ale",
+    "abv": 12,
+    "prices": "30 cl €7 · 33 cl €7,5"
   },
   "8": {
     "id": 62361,
