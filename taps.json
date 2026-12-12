@@ -5,7 +5,7 @@
     "brewery": "Hop Skin",
     "style": "German Pils",
     "abv": 5.2,
-    "prices": "30 cl €5 · 50 cl €6"
+    "prices": "40 cl €5 · 50 cl €6"
   },
   "2": {
     "id": 50309,
@@ -32,12 +32,12 @@
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "5": {
-    "id": 74507,
-    "name": "Death On 2 Legs",
-    "brewery": "Alder Beer Co.",
-    "style": "Imperial IPA",
-    "abv": 8.2,
-    "prices": "30 cl €6,5 · 40 cl €8 · 50 cl €9,5"
+    "id": 96726,
+    "name": "Galinha fugitiva",
+    "brewery": "Wild Raccoon",
+    "style": "Fruit Sour Ale",
+    "abv": 4.8,
+    "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "6": {
     "id": 77281,
