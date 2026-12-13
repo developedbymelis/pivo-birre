@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:12:22.988Z",
+ "updated": "2026-12-13T07:04:29.135Z",
  "list": [
   {
    "id": "97127",
@@ -549,6 +549,15 @@
    "abv": "12",
    "tap": "7",
    "first": "2026-12-10"
+  },
+  {
+   "id": "89735",
+   "name": "Gentle Crime",
+   "brewery": "Wild Raccoon",
+   "style": "Bitter",
+   "abv": "4.1",
+   "tap": "6",
+   "first": "2026-12-13"
   }
  ]
 }

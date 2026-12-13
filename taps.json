@@ -8,12 +8,12 @@
     "prices": "40 cl €5 · 50 cl €6"
   },
   "2": {
-    "id": 50309,
-    "name": "Aventinus",
-    "brewery": "Schneider Weisse",
-    "style": "Bock - Weizenbock",
-    "abv": 8.2,
-    "prices": "30 cl €5,5 · 40 cl €6,5 · 50 cl €8"
+    "id": 58211,
+    "name": "Spaghetti Western",
+    "brewery": "Brewfist",
+    "style": "Imperial Chocolate Coffee Stout",
+    "abv": 8.7,
+    "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "3": {
     "id": 58210,
@@ -40,12 +40,12 @@
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "6": {
-    "id": 77281,
-    "name": "N'ice Chouffe",
-    "brewery": "Brasserie d'Achouffe",
-    "style": "Winter Ale",
-    "abv": 10,
-    "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
+    "id": 89735,
+    "name": "Gentle Crime",
+    "brewery": "Wild Raccoon",
+    "style": "Bitter",
+    "abv": 4.1,
+    "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "7": {
     "id": 39005,
