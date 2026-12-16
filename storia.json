@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:04:29.135Z",
+ "updated": "2026-12-16T03:26:10.554Z",
  "list": [
   {
    "id": "97127",
@@ -558,6 +558,24 @@
    "abv": "4.1",
    "tap": "6",
    "first": "2026-12-13"
+  },
+  {
+   "id": "89633",
+   "name": "Hamberg",
+   "brewery": "Hammer",
+   "style": "Helles",
+   "abv": "4.8",
+   "tap": "1",
+   "first": "2026-12-16"
+  },
+  {
+   "id": "64386",
+   "name": "Kriek Mariage Parfait",
+   "brewery": "Brouwerij Boon",
+   "style": "Lambic - Fruit",
+   "abv": "8",
+   "tap": "10",
+   "first": "2026-12-16"
   }
  ]
 }
