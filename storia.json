@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:58:55.509Z",
+ "updated": "2026-12-17T23:28:30.778Z",
  "list": [
   {
    "id": "97127",
@@ -603,6 +603,15 @@
    "abv": "5.8",
    "tap": "8",
    "first": "2026-12-17"
+  },
+  {
+   "id": "58218",
+   "name": "Sentenza",
+   "brewery": "Brewfist",
+   "style": "Imperial Stout",
+   "abv": "9.4",
+   "tap": "2",
+   "first": "2026-12-18"
   }
  ]
 }
