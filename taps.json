@@ -24,11 +24,11 @@
     "prices": "30 cl €6 · 40 cl €7 · 50 cl €8"
   },
   "4": {
-    "id": 86617,
-    "name": "LUMIT - GLUTEN FREE",
-    "brewery": "Hammer",
+    "id": 62327,
+    "name": "Terzo Miglio",
+    "brewery": "Birrificio Rurale",
     "style": "American Pale Ale (APA)",
-    "abv": 5,
+    "abv": 5.8,
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "5": {
@@ -56,11 +56,11 @@
     "prices": "30 cl €7 · 33 cl €7,5"
   },
   "8": {
-    "id": 62361,
-    "name": "Seta Special",
-    "brewery": "Birrificio Rurale",
-    "style": "Blanche",
-    "abv": 5,
+    "id": 97214,
+    "name": "Zinnefist",
+    "brewery": "Brasserie de la Senne",
+    "style": "IPA",
+    "abv": 5.8,
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "9": {
