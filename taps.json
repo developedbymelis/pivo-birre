@@ -1,9 +1,9 @@
 {
   "1": {
-    "id": 89633,
-    "name": "Hamberg",
-    "brewery": "Hammer",
-    "style": "Helles",
+    "id": 76066,
+    "name": "Zoigl",
+    "brewery": "Friedenfelser",
+    "style": "Zwickel / Keller / Landbier",
     "abv": 4.8,
     "prices": "40 cl €5 · 50 cl €6"
   },
@@ -48,12 +48,12 @@
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5"
   },
   "7": {
-    "id": 39005,
-    "name": "Stille Nacht",
-    "brewery": "De Dolle Brouwers",
-    "style": "Belgian Strong Ale",
-    "abv": 12,
-    "prices": "30 cl €7 · 33 cl €7,5"
+    "id": 80784,
+    "name": "Avec les Bons Voeux",
+    "brewery": "Brasserie Dupont",
+    "style": "Belgian Strong Golden Ale",
+    "abv": 9.5,
+    "prices": "30 cl €6,5 · 40 cl €8 · 50 cl €10"
   },
   "8": {
     "id": 97214,

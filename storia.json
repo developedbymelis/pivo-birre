@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:28:30.778Z",
+ "updated": "2026-12-18T23:42:06.979Z",
  "list": [
   {
    "id": "97127",
@@ -612,6 +612,24 @@
    "abv": "9.4",
    "tap": "2",
    "first": "2026-12-18"
+  },
+  {
+   "id": "76066",
+   "name": "Zoigl",
+   "brewery": "Friedenfelser",
+   "style": "Zwickel / Keller / Landbier",
+   "abv": "4.8",
+   "tap": "1",
+   "first": "2026-12-19"
+  },
+  {
+   "id": "80784",
+   "name": "Avec les Bons Voeux",
+   "brewery": "Brasserie Dupont",
+   "style": "Belgian Strong Golden Ale",
+   "abv": "9.5",
+   "tap": "7",
+   "first": "2026-12-19"
   }
  ]
 }
