@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:42:06.979Z",
+ "updated": "2026-12-19T18:51:07.091Z",
  "list": [
   {
    "id": "97127",
@@ -629,6 +629,15 @@
    "style": "Belgian Strong Golden Ale",
    "abv": "9.5",
    "tap": "7",
+   "first": "2026-12-19"
+  },
+  {
+   "id": "88561",
+   "name": "Cold Ipa",
+   "brewery": "Birrificio Rurale",
+   "style": "Cold IPA",
+   "abv": "6.5",
+   "tap": "3",
    "first": "2026-12-19"
   }
  ]
