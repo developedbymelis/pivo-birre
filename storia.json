@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:51:07.091Z",
+ "updated": "2026-12-19T21:51:59.825Z",
  "list": [
   {
    "id": "97127",
@@ -638,6 +638,15 @@
    "style": "Cold IPA",
    "abv": "6.5",
    "tap": "3",
+   "first": "2026-12-19"
+  },
+  {
+   "id": "74163",
+   "name": "Asprilla",
+   "brewery": "Hammer",
+   "style": "Berliner Weisse",
+   "abv": "4",
+   "tap": "5",
    "first": "2026-12-19"
   }
  ]
