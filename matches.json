@@ -1,15 +1,7 @@
 {
-  "updated": "2026-12-20T16:08:21.070Z",
+  "updated": "2026-12-20T23:32:43.826Z",
   "source": "ESPN",
   "list": [
-    {
-      "home": "Atalanta",
-      "away": "Napoli",
-      "date": "2026-12-20",
-      "time": "20:45",
-      "competition": "Serie A",
-      "priority": true
-    },
     {
       "home": "Udinese",
       "away": "Atalanta",
