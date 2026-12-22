@@ -30,10 +30,10 @@
     "file": "stories/2026-12-19-2152-spina-5-asprilla.mp4"
   },
   "6": {
-    "id": 89735,
+    "id": 79152,
     "prices": "30 cl €5 · 40 cl €6 · 50 cl €7,5",
-    "at": 1797145546418,
-    "file": "stories/2026-12-13-0705-spina-6-gentle-crime.mp4"
+    "pending": true,
+    "tries": 1
   },
   "7": {
     "id": 80784,
