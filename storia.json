@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:26:56.395Z",
+ "updated": "2026-12-23T20:52:00.520Z",
  "list": [
   {
    "id": "97127",
@@ -657,6 +657,15 @@
    "abv": "4",
    "tap": "6",
    "first": "2026-12-22"
+  },
+  {
+   "id": "97160",
+   "name": "MOSAIC NEIPA",
+   "brewery": "Wild Raccoon",
+   "style": "NEIPA",
+   "abv": "6.6",
+   "tap": "3",
+   "first": "2026-12-23"
   }
  ]
 }
