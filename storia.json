@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:52:00.520Z",
+ "updated": "2026-12-24T01:08:08.308Z",
  "list": [
   {
    "id": "97127",
@@ -666,6 +666,15 @@
    "abv": "6.6",
    "tap": "3",
    "first": "2026-12-23"
+  },
+  {
+   "id": "84866",
+   "name": "Scent of Hops",
+   "brewery": "Birrificio Rurale",
+   "style": "Double IPA",
+   "abv": "8",
+   "tap": "8",
+   "first": "2026-12-24"
   }
  ]
 }
