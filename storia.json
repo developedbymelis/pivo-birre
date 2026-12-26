@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:24:54.078Z",
+ "updated": "2026-12-26T22:14:31.402Z",
  "list": [
   {
    "id": "97127",
@@ -683,6 +683,15 @@
    "style": "Helles",
    "abv": "4.2",
    "tap": "1",
+   "first": "2026-12-26"
+  },
+  {
+   "id": "79151",
+   "name": "Macclesfield",
+   "brewery": "Shire Brewing",
+   "style": "English Dark Mild Ale",
+   "abv": "3.5",
+   "tap": "4",
    "first": "2026-12-26"
   }
  ]
