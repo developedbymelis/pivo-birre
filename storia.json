@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:14:31.402Z",
+ "updated": "2026-12-27T19:44:35.897Z",
  "list": [
   {
    "id": "97127",
@@ -693,6 +693,15 @@
    "abv": "3.5",
    "tap": "4",
    "first": "2026-12-26"
+  },
+  {
+   "id": "97658",
+   "name": "Crush",
+   "brewery": "Hop Skin",
+   "style": "American Wheat Pale",
+   "abv": "5.2",
+   "tap": "10",
+   "first": "2026-12-27"
   }
  ]
 }
