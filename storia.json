@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:44:35.897Z",
+ "updated": "2026-12-27T23:18:34.077Z",
  "list": [
   {
    "id": "97127",
@@ -702,6 +702,15 @@
    "abv": "5.2",
    "tap": "10",
    "first": "2026-12-27"
+  },
+  {
+   "id": "91472",
+   "name": "Cross Your Heart",
+   "brewery": "Wild Raccoon",
+   "style": "NEIPA",
+   "abv": "6.7",
+   "tap": "3",
+   "first": "2026-12-28"
   }
  ]
 }
