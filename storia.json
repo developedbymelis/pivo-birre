@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:18:34.077Z",
+ "updated": "2026-12-28T21:38:32.765Z",
  "list": [
   {
    "id": "97127",
@@ -710,6 +710,15 @@
    "style": "NEIPA",
    "abv": "6.7",
    "tap": "3",
+   "first": "2026-12-28"
+  },
+  {
+   "id": "81458",
+   "name": "Winter Aprico(a)t",
+   "brewery": "Hop Skin",
+   "style": "Belgian Tripel",
+   "abv": "11",
+   "tap": "7",
    "first": "2026-12-28"
   }
  ]
