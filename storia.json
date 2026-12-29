@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:38:32.765Z",
+ "updated": "2026-12-29T20:23:14.542Z",
  "list": [
   {
    "id": "97127",
@@ -720,6 +720,15 @@
    "abv": "11",
    "tap": "7",
    "first": "2026-12-28"
+  },
+  {
+   "id": "85123",
+   "name": "Troppo toosten",
+   "brewery": "Hop Skin",
+   "style": "Belgian Blonde Ale",
+   "abv": "5.8",
+   "tap": "10",
+   "first": "2026-12-29"
   }
  ]
 }
