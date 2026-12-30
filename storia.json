@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:23:14.542Z",
+ "updated": "2026-12-30T22:18:33.079Z",
  "list": [
   {
    "id": "97127",
@@ -729,6 +729,15 @@
    "abv": "5.8",
    "tap": "10",
    "first": "2026-12-29"
+  },
+  {
+   "id": "97476",
+   "name": "Limits Of Mercy",
+   "brewery": "Wild Raccoon",
+   "style": "Double IPA",
+   "abv": "7.6",
+   "tap": "8",
+   "first": "2026-12-30"
   }
  ]
 }
