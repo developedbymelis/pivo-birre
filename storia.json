@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:18:33.079Z",
+ "updated": "2026-12-31T23:07:32.508Z",
  "list": [
   {
    "id": "97127",
@@ -738,6 +738,15 @@
    "abv": "7.6",
    "tap": "8",
    "first": "2026-12-30"
+  },
+  {
+   "id": "93374",
+   "name": "Purpose Of Life",
+   "brewery": "Wild Raccoon",
+   "style": "Helles",
+   "abv": "4.6",
+   "tap": "1",
+   "first": "2027-01-01"
   }
  ]
 }
